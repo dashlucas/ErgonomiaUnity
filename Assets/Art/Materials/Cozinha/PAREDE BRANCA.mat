@@ -99,7 +99,7 @@ Material:
     - _QueueControl: 0
     - _QueueOffset: 0
     - _REFLECTIONS_IOR: 1.52
-    - _REFLECTIONS_ROUGHNESS: 0
+    - _REFLECTIONS_ROUGHNESS: 0.2
     - _REFLECTIONS_WEIGHT: 0
     - _ReceiveShadows: 1
     - _Smoothness: 0
@@ -114,7 +114,7 @@ Material:
     - _XRMotionVectorsPass: 1
     - _ZWrite: 1
     m_Colors:
-    - _BASE_COLOR: {r: 0.8627451, g: 0.8627451, b: 0.8627451, a: 1}
+    - _BASE_COLOR: {r: 1, g: 1, b: 1, a: 1}
     - _BaseColor: {r: 0.93705744, g: 0.93705744, b: 0.93705744, a: 1}
     - _Color: {r: 1, g: 1, b: 1, a: 1}
     - _EMISSION_COLOR: {r: 1, g: 1, b: 1, a: 1}
