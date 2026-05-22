@@ -48,7 +48,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ArrowPointer
   visualGeometry: {fileID: 7576784488818438730}
   amplitude: 5
-  speed: 1
+  speed: 7
 --- !u!114 &3161103220841681218
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -90,7 +90,7 @@ Transform:
   m_GameObject: {fileID: 4121293067687914194}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 2.3813362}
+  m_LocalPosition: {x: 0, y: 0, z: 2.0896819}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
