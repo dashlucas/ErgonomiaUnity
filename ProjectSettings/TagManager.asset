@@ -6,6 +6,26 @@ TagManager:
   tags:
   - Anchor
   - ObjectiveTarget
+  - QDSUIBackplateGradient
+  - QDSUISection
+  - QDSUIIcon
+  - QDSUISharedThemeColor
+  - QDSUIPrimaryButton
+  - QDSUISecondaryButton
+  - QDSUIAccentColor
+  - QDSUITextInvertedColor
+  - QDSUITextSecondaryInvertedColor
+  - QDSUIToggleButton
+  - QDSUITextSecondaryColor
+  - QDSUIToggleCheckboxRadio
+  - QDSUITooltip
+  - QDSUIToggleBorderlessButton
+  - QDSUITextInputField
+  - QDSUIDestructiveButton
+  - QDSUIToggleSwitch
+  - QDSUIBackplate
+  - QDSUIBorderlessButton
+  - QDSUIToggleThumbnail
   layers:
   - Default
   - TransparentFX
